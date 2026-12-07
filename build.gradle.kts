@@ -5,8 +5,8 @@ group = "objektwerks"
 version = "0.6-SNAPSHOT"
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
     id("com.adarshr.test-logger") version "4.0.0"
     id("com.google.devtools.ksp") version "2.3.14"
@@ -16,7 +16,7 @@ repositories {
     mavenCentral()
 }
 
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val kotlinxSerializationVersion = "1.13.0"
 val fritz2Version = "1.0-RC20"
 val ktorVersion = "3.6.2"
