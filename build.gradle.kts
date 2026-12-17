@@ -21,7 +21,7 @@ val kotlinxSerializationVersion = "1.13.0"
 val fritz2Version = "1.0-RC20"
 val ktorVersion = "3.6.3"
 val exposedVersion = "0.61.0" // Don't upgrade!
-val hopliteVersion = "3.0.8"
+val hopliteVersion = "3.0.11"
 
 kotlin {
     jvm {
